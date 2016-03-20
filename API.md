@@ -1,6 +1,9 @@
 __Company__
 
-GET /company/:id  
+GET /1/company/[company_id]
+
+* Required permission: read
+* Arguments:
 
     { 
       id: 42
@@ -14,7 +17,7 @@ GET /company/:id
             date: '2015-08-01',
             type: 'raised funds',
             series: 'seed',
-            investors: [ 'Monashees', 'Redpoint e.ventures', '500Startups'],
+            investors: [ 'Monashees', 'Redpoint e.ventures', '500Startups' ],
             currency: 'BRL',
             amount: 3_000_000
           } ],
@@ -49,5 +52,8 @@ GET /company/:id
         }
     }
 
-        
+POST /1/companies
 
+* Required permission: write
+* Arguments:
+  ** `name` (required): a string with a length from `1` to `16384`
