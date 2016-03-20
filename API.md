@@ -4,7 +4,7 @@ GET /1/company/[company_id]
 
 * Required permission: read
 * Arguments: none
-
+    
     { 
       id: 42
       name: 'Magnetis'
