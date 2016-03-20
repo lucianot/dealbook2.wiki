@@ -1,4 +1,6 @@
-Company  
+__Company__
+
+GET /company/:id  
 
     { 
       id: 42
