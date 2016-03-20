@@ -3,8 +3,7 @@ __Company__
 GET /1/company/[company_id]
 
 Required permission: read
-Arguments:
-
+Arguments:  
 
     { 
       id: 42
