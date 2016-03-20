@@ -52,7 +52,7 @@ GET /1/company/[company_id]
           image: '/people/42/mug.png'
         }
     }
-
+````
 
 POST /1/companies
 
