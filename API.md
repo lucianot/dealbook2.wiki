@@ -2,8 +2,8 @@ __Company__
 
 GET /1/company/[company_id]
 
-* Required permission: read
-* Arguments:
+Required permission: read
+Arguments:
 
 
     { 
