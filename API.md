@@ -58,4 +58,4 @@ POST /1/companies
 
 * Required permission: write
 * Arguments:
-  ** `name` (required): a string with a length from `1` to `16384`
+  - `name` (required): a string with a length from `1` to `16384`
