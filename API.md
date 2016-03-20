@@ -6,13 +6,13 @@ GET /1/company/[company_id]
 * Arguments: none
   
 ````  
-    { 
-      "object": "company",
-      "id": "42",
-      "name": "Magnetis",
-      "description": "Magnetis is the best online advisor ever",
-      "logo": "/companies/42/logo.png",
-      "website": "magnetis.com.br",
+{ 
+  "object": "company",
+  "id": "42",
+  "name": "Magnetis",
+  "description": "Magnetis is the best online advisor ever",
+  "logo": "/companies/42/logo.png",
+  "website": "magnetis.com.br",
       "social_links": [ 
         "twitter.com/@magnetis" 
       ],
