@@ -16,6 +16,35 @@ Company
             currency: 'BRL',
             amount: 3_000_000
           } ],
+      markets: [ 'financial services', 'advisor' ],
+      locations: [ 'São Paulo, Brazil' ],
+      people: 
+        [ {
+            id: 1,
+            name: 'Luciano Tavares',
+            role: 'CEO',
+            image: '/people/1/mug.png'
+          },
+          {
+            id: 2,
+            name: 'Fabiano Beselga',
+            role: 'CTO',
+            image: '/people/2/mug.png'
+          } ],
+      created: 
+        {
+          time: '2016-01-01 12:20:00',
+          user_id: 42,
+          name: 'Diego Gomes',
+          image: '/people/42/mug.png'
+        },
+      verified:
+        {
+          time: '2016-01-01 12:20:00',
+          user_id: 42,
+          name: 'Diego Gomes',
+          image: '/people/42/mug.png'
+        }
     }
 
         
