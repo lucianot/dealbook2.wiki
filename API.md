@@ -7,10 +7,11 @@ GET /1/company/[company_id]
   
 ````  
     { 
-      id: 42
-      name: 'Magnetis'
-      description: 'Magnetis is the best online advisor ever'
-      website: 'magnetis.com.br'
+      id: 42,
+      name: 'Magnetis',
+      description: 'Magnetis is the best online advisor ever',
+      logo: '/companies/42/logo.png',
+      website: 'magnetis.com.br',
       social_links: [ 'twitter.com/@magnetis' ],
       deals:
         [ { 
@@ -59,3 +60,5 @@ POST /1/companies
 * Required permission: write
 * Arguments:
   - `name` (required): a string with a length from `1` to `16384`
+  - `description` (optional): a string with a length from `1` to `16384`
+  - `website`(optional): a string with a length from `1` to `16384`
