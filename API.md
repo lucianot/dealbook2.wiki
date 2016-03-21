@@ -16,6 +16,13 @@ GET /1/company.json?id=[company_id]
   "social_links": [ 
     "twitter.com/@magnetis" 
   ],
+  "markets": [
+    "financial services",
+    "advisor"
+  ],
+  "locations": [
+    "São Paulo, Brazil"
+  ],
   "deals": [ 
     { 
       "id": "1234", 
@@ -30,13 +37,6 @@ GET /1/company.json?id=[company_id]
       "currency": "BRL",
       "amount": 3_000_000
     } 
-  ],
-  "markets": [
-    "financial services",
-    "advisor"
-  ],
-  "locations": [
-    "São Paulo, Brazil"
   ],
   "people": [
     {
@@ -87,5 +87,39 @@ POST /1/companies.json
   "locations": [
     "São Paulo, Brazil"
   ]
+}
+````
+* Sample response:
+
+````  
+{ 
+  "object": "company",
+  "id": "42",
+  "name": "Magnetis",
+  "description": "Magnetis is the best online advisor ever",
+  "logo": "/companies/42/logo.png",
+  "website": "magnetis.com.br",
+  "social_links": [ 
+    "twitter.com/@magnetis" 
+  ],
+  "markets": [
+    "financial services",
+    "advisor"
+  ],
+  "locations": [
+    "São Paulo, Brazil"
+  ],
+  "created": {
+    "time": "2012-02-15T15:12:21-05:00",
+    "user_id: 42,
+    "name": "Diego Gomes",
+    "image": "/people/42/mug.png"
+  },
+  "verified": {
+    "time": "2012-02-15T15:12:21-05:00",
+    "user_id": "42",
+    "name": "Diego Gomes",
+    "image": "/people/42/mug.png"
+  }
 }
 ````
