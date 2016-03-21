@@ -114,12 +114,6 @@ POST /1/companies.json
     "user_id: 42,
     "name": "Diego Gomes",
     "image": "/people/42/mug.png"
-  },
-  "verified": {
-    "time": "2012-02-15T15:12:21-05:00",
-    "user_id": "42",
-    "name": "Diego Gomes",
-    "image": "/people/42/mug.png"
   }
 }
 ````
