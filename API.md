@@ -1,10 +1,10 @@
 __Company__
 
-GET /1/company/[company_id]
+GET /1/company.json?id=[company_id]
 
 * Required permission: read
-* Arguments: none
-  
+* Sample response:
+
 ````  
 { 
   "object": "company",
@@ -53,13 +53,13 @@ GET /1/company/[company_id]
     }
   ],
   "created": {
-    "time": "2016-01-01 12:20:00",
+    "time": "2012-02-15T15:12:21-05:00",
     "user_id: 42,
     "name": "Diego Gomes",
     "image": "/people/42/mug.png"
   },
   "verified": {
-    "time": "2016-01-02 12:20:00",
+    "time": "2012-02-15T15:12:21-05:00",
     "user_id": "42",
     "name": "Diego Gomes",
     "image": "/people/42/mug.png"
@@ -67,10 +67,25 @@ GET /1/company/[company_id]
 }
 ````
 
-POST /1/companies
+POST /1/companies.json
 
 * Required permission: write
-* Arguments:
-  - `name` (required): a string with a length from `1` to `16384`
-  - `description` (optional): a string with a length from `1` to `16384`
-  - `website`(optional): a string with a length from `1` to `16384`
+
+````  
+{ 
+  "name": "Magnetis",
+  "description": "Magnetis is the best online advisor ever",
+  "logo": "/companies/42/logo.png",
+  "website": "magnetis.com.br",
+  "social_links": [ 
+    "twitter.com/@magnetis" 
+  ],
+  "markets": [
+    "financial services",
+    "advisor"
+  ],
+  "locations": [
+    "São Paulo, Brazil"
+  ]
+}
+````
