@@ -58,6 +58,12 @@ GET /1/company.json?id=[company_id]
     "name": "Diego Gomes",
     "image": "/people/42/mug.png"
   },
+  "modified": {
+    "time": "2012-02-15T15:12:21-05:00",
+    "user_id: 48,
+    "name": "Elon Musk",
+    "image": "/people/48/mug.png"
+  },
   "verified": {
     "time": "2012-02-15T15:12:21-05:00",
     "user_id": "42",
