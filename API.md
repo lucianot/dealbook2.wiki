@@ -1,5 +1,65 @@
 __Company__
 
+GET /1/companies.json
+
+* Required permission: read
+* Sample response:
+
+````
+HTTP/1.1 200 OK  
+{ 
+  "companies": [
+    {
+      "id": "42",
+      "name": "Magnetis",
+      "description": "Magnetis is the best online advisor ever",
+      "logo": "/companies/42/logo.png",
+      "website": "magnetis.com.br",
+      "social_links": [ 
+        "twitter.com/@magnetis" 
+      ],
+      "markets": [
+        "financial services",
+        "advisor"
+      ],
+      "locations": [
+        "São Paulo, Brazil"
+      ],
+      "created": {
+        "time": "2012-02-15T15:12:21-05:00",
+        "user_id: 42,
+        "name": "Diego Gomes",
+        "image": "/people/42/mug.png"
+      }
+    },
+    {
+      "id": "84",
+      "name": "RockContent",
+      "description": "RockContent rocks!",
+      "logo": "/companies/84/logo.png",
+      "website": "rockcontent.com.br",
+      "social_links": [ 
+        "twitter.com/@rockcontent" 
+      ],
+      "markets": [
+        "content marketing",
+        "marketing"
+      ],
+      "locations": [
+        "Belo Horizonte, Brazil"
+      ],
+      "created": {
+        "time": "2012-02-15T15:12:21-05:00",
+        "user_id: 1,
+        "name": "Luciano Tavares",
+        "image": "/people/1/mug.png"
+      }
+    }
+  ]
+}
+````
+
+
 GET /1/companies/{{company_id}}.json
 
 * Required permission: read
