@@ -5,7 +5,8 @@ GET /1/companies/{{company_id}}.json
 * Required permission: read
 * Sample response:
 
-````  
+````
+HTTP/1.1 200 OK  
 { 
   "object": "company",
   "id": "42",
@@ -77,7 +78,8 @@ POST /1/companies.json
 
 * Required permission: write
 
-````  
+````
+HTTP/1.1 201 Created  
 { 
   "name": "Magnetis",
   "description": "Magnetis is the best online advisor ever",
