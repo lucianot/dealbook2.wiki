@@ -78,8 +78,7 @@ POST /1/companies.json
 
 * Required permission: write
 
-````
-HTTP/1.1 201 Created  
+```` 
 { 
   "name": "Magnetis",
   "description": "Magnetis is the best online advisor ever",
@@ -99,7 +98,8 @@ HTTP/1.1 201 Created
 ````
 * Sample response:
 
-````  
+````
+HTTP/1.1 201 Created   
 { 
   "object": "company",
   "id": "42",
