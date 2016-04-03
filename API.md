@@ -1,6 +1,6 @@
 __Company__
 
-GET /1/company/{{company_id}}.json
+GET /1/companies/{{company_id}}.json
 
 * Required permission: read
 * Sample response:
