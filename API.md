@@ -267,7 +267,7 @@ HTTP/1.1 201 Created
 ````
 ===
 
-`PUT /1/companies/{{company_id}}.json` 
+`PUT /1/companies/{{company_id}}.json`  
 Update a company
 
 * Required permission: write
