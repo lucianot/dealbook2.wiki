@@ -11,6 +11,7 @@ Get a list of companies
 ````
 HTTP/1.1 200 OK  
 { 
+  "object": "list",
   "companies": [
     {
       "id": "42",
