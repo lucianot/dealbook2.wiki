@@ -62,6 +62,7 @@ HTTP/1.1 200 OK
 }
 ````
 
+===
 
 `GET /1/companies/{{company_id}}.json`  
 Get a single company
