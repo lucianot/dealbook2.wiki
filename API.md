@@ -6,6 +6,7 @@ Get a list of companies
 * Required permission: read
 * Arguments:    
     + `limit`: amount of results (default: 50)
+    + `page`: page to show (default: 1)
 * Sample response:
 
 ````
