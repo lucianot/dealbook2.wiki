@@ -138,6 +138,7 @@ HTTP/1.1 200 OK
   }
 }
 ````
+===
 
 `POST /1/companies.json` 
 Create a new company
