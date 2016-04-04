@@ -306,3 +306,15 @@ HTTP/1.1 200 OK
   }
 }
 ````
+===
+
+`DELETE /1/companies/{{company_id}}.json`  
+Update a company
+
+* Required permission: write
+* Sample response:
+
+````
+HTTP/1.1 200 OK  
+{}
+````
