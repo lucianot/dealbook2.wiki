@@ -1,11 +1,11 @@
 __Company__
 
-`GET /1/companies.json`
+`GET /1/companies.json`  
 Get a list of companies
 
 * Required permission: read
 * Arguments:
-  ** limit: amount of results (default: 50)
+** limit: amount of results (default: 50)
 * Sample response:
 
 ````
