@@ -265,3 +265,44 @@ HTTP/1.1 201 Created
   }
 }
 ````
+===
+
+`PUT /1/companies/{{company_id}}.json` 
+Update a company
+
+* Required permission: write
+
+```` 
+{ 
+  "description": "Magnetis is the most awesome online advisor ever"
+}
+````
+* Sample response:
+
+````
+HTTP/1.1 200 OK  
+{ 
+  "object": "company",
+  "id": "42",
+  "name": "Magnetis",
+  "description": "Magnetis is the most awesome online advisor ever",
+  "logo": "/companies/42/logo.png",
+  "website": "magnetis.com.br",
+  "social_links": [ 
+    "twitter.com/@magnetis" 
+  ],
+  "markets": [
+    "financial services",
+    "advisor"
+  ],
+  "locations": [
+    "São Paulo, Brazil"
+  ],
+  "created": {
+    "time": "2012-02-15T15:12:21-05:00",
+    "user_id: 42,
+    "name": "Diego Gomes",
+    "image": "/people/42/mug.png"
+  }
+}
+````
