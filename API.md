@@ -4,7 +4,7 @@ __Company__
 Get a list of companies
 
 * Required permission: read
-* Arguments:
+* Arguments:    
 ** limit: amount of results (default: 50)
 * Sample response:
 
@@ -63,7 +63,7 @@ HTTP/1.1 200 OK
 ````
 
 
-`GET /1/companies/{{company_id}}.json`
+`GET /1/companies/{{company_id}}.json`  
 Get a single company
 
 * Required permission: read
@@ -138,7 +138,7 @@ HTTP/1.1 200 OK
 }
 ````
 
-POST /1/companies.json
+`POST /1/companies.json` 
 Create a new company
 
 * Required permission: write
